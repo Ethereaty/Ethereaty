@@ -11,7 +11,7 @@ I cultured and filmed freshwater flatworms. A worm could curl and straighten whi
   </picture></a>
 </p>
 
-[Explore the illustration](https://ethereaty.github.io/#nutus) to switch between position, outline and midline. A single dot can tell you where the worm is. The midline shows how much it bends.
+[Watch the 23-second preview](https://ethereaty.github.io/#nutus-preview) or [try the illustration](https://ethereaty.github.io/#nutus). Switch between the center, outline and midline to see what each measurement captures.
 
 [How the measurement works](https://github.com/Ethereaty/Nutus#what-a-speed-trace-can-miss) · [Animal study and limitations](https://github.com/Ethereaty/Nutus/blob/main/CAPABILITIES.md)
 
