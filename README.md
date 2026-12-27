@@ -4,9 +4,14 @@ I’m Qi Zhong, a life sciences undergraduate at Shenzhen University. I’m curi
 
 I cultured and filmed freshwater flatworms. A worm could curl and straighten while its center barely moved, so I built Nutus to track its outline and midline alongside its position.
 
-<a href="https://github.com/Ethereaty/Nutus"><img src="assets/bending.gif" width="720" alt="In this synthetic video the blue dot marks the centroid. The curve dips as the body bends."></a>
+<p align="center">
+  <a href="https://ethereaty.github.io/#nutus"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/flatworm-dark.svg">
+    <img src="assets/flatworm-light.svg" width="500" alt="Illustrated amber flatworm with paired eyes, a tapered tail and a white dot marking the center of its silhouette.">
+  </picture></a>
+</p>
 
-In this **synthetic example**, the curve drops as the body bends. [Compare frames 84 and 103](https://ethereaty.github.io/#nutus) to see how the posture changes while the two center positions stay less than 0.04 mm apart.
+[Explore the illustration](https://ethereaty.github.io/#nutus) to switch between position, outline and midline. A single dot can tell you where the worm is. The midline shows how much it bends.
 
 [How the measurement works](https://github.com/Ethereaty/Nutus#what-a-speed-trace-can-miss) · [Animal study and limitations](https://github.com/Ethereaty/Nutus/blob/main/CAPABILITIES.md)
 
