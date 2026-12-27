@@ -6,8 +6,8 @@ I cultured and filmed freshwater flatworms. A worm could curl and straighten whi
 
 <p align="center">
   <a href="https://ethereaty.github.io/#nutus"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/flatworm-dark.svg">
-    <img src="assets/flatworm-light.svg" width="500" alt="Illustrated amber flatworm with paired eyes, a tapered tail and a white dot marking the center of its silhouette.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://ethereaty.github.io/figures/flatworm-dark.svg">
+    <img src="https://ethereaty.github.io/figures/flatworm-light.svg" width="500" alt="Illustrated amber flatworm with paired eyes, a tapered tail and a white dot marking the center of its silhouette.">
   </picture></a>
 </p>
 
@@ -20,8 +20,8 @@ I cultured and filmed freshwater flatworms. A worm could curl and straighten whi
 In marine flatworm taxonomy, I needed to know which DNA sequences went into each tip of a tree. I built Arkhe to keep the source records and analysis settings together.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contrast-en-dark.svg">
-  <img src="assets/contrast-en-light.svg" width="720" alt="Trees from 3,516 and 3,517 sites. The bold branches have 54% and 44% support.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://ethereaty.github.io/figures/contrast-en-dark.svg">
+  <img src="https://ethereaty.github.io/figures/contrast-en-light.svg" width="720" alt="Trees from 3,516 and 3,517 sites. The bold branches have 54% and 44% support.">
 </picture>
 
 [Switch between two trees](https://ethereaty.github.io/#arkhe) built from the same **20 public records**. One version of ClipKIT kept a column of the 28S alignment that another removed. The placement of *Echinoplana* changed, with weak support in both trees.
