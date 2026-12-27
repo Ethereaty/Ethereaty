@@ -11,7 +11,7 @@ I cultured and filmed freshwater flatworms. A worm could curl and straighten whi
   </picture></a>
 </p>
 
-[Watch the 23-second preview](https://ethereaty.github.io/#nutus-preview) or [try the illustration](https://ethereaty.github.io/#nutus). Switch between the center, outline and midline to see what each measurement captures.
+[Watch Nutus track a real flatworm (0:58)](https://ethereaty.github.io/#nutus-showcase) or [explore the illustration](https://ethereaty.github.io/#nutus). Follow the center of the body, then compare it with the changing midline.
 
 [How the measurement works](https://github.com/Ethereaty/Nutus#what-a-speed-trace-can-miss) · [Animal study and limitations](https://github.com/Ethereaty/Nutus/blob/main/CAPABILITIES.md)
 
